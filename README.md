@@ -2,7 +2,9 @@
 
 A deep learning project that classifies a photo as a **cat** or a **dog**. It includes a CNN built from scratch in TensorFlow/Keras, a model trained with Google Teachable Machine, and a Streamlit web app for predictions.
 
-## Features
+**Live demo:** [Open the app](https://cats-vs-dogs-cnn-classifier-fyu5nykkcuddrehcsbw2k3.streamlit.app/)
+
+
 
 - Upload a JPG or PNG image and get a prediction
 - Confidence score for both classes
@@ -80,16 +82,6 @@ Accuracy figures are from the final epoch.
 [Dogs vs Cats on Kaggle](https://www.kaggle.com/datasets/salader/dogsvscats). The notebook uses 20,000 training and 5,000 validation images. The dataset is not included in this repository.
 
 To run the notebook (written for Google Colab), upload your own `kaggle.json` API token first.
-
-## Limitations
-
-- The app always answers Cat or Dog, even for an image containing neither.
-- The custom CNN overfits: validation accuracy is well below training accuracy and varies between epochs.
-
-## Future Improvements
-
-- Add data augmentation and early stopping to the custom CNN
-- Evaluate both models on the same test set
 
 ## Author
 
